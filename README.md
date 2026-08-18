@@ -20,6 +20,62 @@ Run the provided installation script in your PowerShell console. Once executed, 
 
 ---
 
+## COMMANDS LIST
+	GabeSSH [-Target] <string> [-cmd <string>]  [<CommonParameters>]
+	GabeSSH -Conn <string> [-cmd <string>]  [<CommonParameters>]
+	GabeSSH -AddUser <string> -pass <Object>  [<CommonParameters>]
+	GabeSSH -UpdateUser <string> -pass <Object>  [<CommonParameters>]
+	GabeSSH -RemoveUser <string>  [<CommonParameters>]
+	GabeSSH -NewConn -name <string> -serv <string> -user <string> [-sshKey <string>]  [<CommonParameters>]
+	GabeSSH -RemoveConn -name <string>
+	GabeSSH -List {users | conns | connections | bookmarks}  [<CommonParameters>]
+
+### Parameters List
+        .PARAMETER Target
+        Specifies the direct connection target in the format user@server.
+
+        .PARAMETER Conn
+        Specifies the name of a saved connection bookmark to use for the session.
+
+        .PARAMETER Cmd
+        The remote command to execute. If omitted, an interactive session is launched.
+        If a command is passed - Returns an object formatted as: @{ exitCode=0; response="output" }
+
+        .PARAMETER AddUser
+        Adds a new user to the secure local credential store.
+
+        .PARAMETER UpdateUser
+        Updates the password for an existing user in the credential store.
+
+        .PARAMETER RemoveUser
+        Removes a user from the secure local credential store.
+
+        .PARAMETER Pass
+        The password to store. Accepts either a PS-SecureString object or a plain text string (which is immediately encrypted).
+
+        .PARAMETER NewConn
+        Switch parameter to initiate the creation of a new connection bookmark.
+
+        .PARAMETER RemoveConn
+        Switch parameter to initiate the removal of an existing connection bookmark.
+
+        .PARAMETER Name
+        The shortcut name for the existing or new connection bookmark (e.g., "pi-local").
+
+        .PARAMETER Serv
+        The server address or IP for the new connection bookmark.
+
+        .PARAMETER User
+        The username to associate with the new connection bookmark.
+
+        .PARAMETER SshKey
+        The absolute path to an SSH private key file to use for the bookmark (Optional).
+
+        .PARAMETER List
+        Lists stored data. Accepted values are 'users', 'conns', 'connections', or 'bookmarks'.
+
+---
+
 ## Usage Guide
 
 ### 1. Managing Users and Passwords

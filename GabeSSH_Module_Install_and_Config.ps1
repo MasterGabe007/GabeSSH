@@ -6,25 +6,6 @@
 	When listing connections, it cross-references the saved users and the bookmark's SSH key settings to display the available logon methods dynamically.
 	
 	Run this updated script in your PowerShell console to install or update the GabeSSH module.
-	
-	COMMANDS LIST:
-		# Connection and New Configs
-		GabeSSH [-Target] <string> [-cmd <string>]  [<CommonParameters>]
-		GabeSSH -Conn <string> [-cmd <string>]  [<CommonParameters>]
-		GabeSSH -AddUser <string> -pass <Object>  [<CommonParameters>]
-		GabeSSH -UpdateUser <string> -pass <Object>  [<CommonParameters>]
-		GabeSSH -RemoveUser <string>  [<CommonParameters>]
-		GabeSSH -NewConn -name <string> -serv <string> -user <string> [-sshKey <string>]  [<CommonParameters>]
-        GabeSSH -RemoveConn -name <string>
-		GabeSSH -List {users | conns | connections | bookmarks}  [<CommonParameters>]
-		
-		# List all stored users
-		GabeSSH -list users
-		
-		# List all bookmarks (these three are identical)
-		GabeSSH -list conns
-		GabeSSH -list connections
-		GabeSSH -list bookmarks
 #>
 
 
